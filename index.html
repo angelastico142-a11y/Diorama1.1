@@ -12,12 +12,11 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     /* ==========================================================================
-       SISTEMA DE DISEÑO · GRUPO DIOMARA (VERSIÓN EJECUTIVA REFINADA)
-       - Sin barra superior innecesaria ("Para empresas / Para personas" eliminado)
-       - Logotipo de Grupo Diomara amplio y nítido en cabecera y menú
-       - Menú móvil de pantalla cómoda con botones grandes y espaciados (estilo Rubén Duque)
-       - Portada con fotografía de conferencia de fondo + retrato circular de Demian
-       - Accesibilidad WCAG 2.1 AA optimizada para lectores de pantalla (NVDA / JAWS / VoiceOver)
+       SISTEMA DE DISEÑO · GRUPO DIOMARA (VERSIÓN EJECUTIVA DE ALTO IMPACTO)
+       - Portada enriquecida con historia, certificaciones, temas estrella y muestra
+       - Fondo de conferencia (Demian.jpeg) con transparencia equilibrada y visible
+       - Menú tipo tarjetas con ícono, subtítulo, signo "+" y redes sociales arriba
+       - Accesibilidad WCAG 2.1 AA optimizada para lectores de pantalla
        ========================================================================== */
     :root {
       --bg: #FBF8F3;
@@ -52,7 +51,7 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Accesibilidad: Enlace saltar al contenido y anillo de enfoque */
+    /* Accesibilidad */
     .skip-link {
       position: absolute;
       left: -9999px;
@@ -86,11 +85,11 @@
     .wrap {
       max-width: 74rem;
       margin: 0 auto;
-      padding: 0 1.4rem;
+      padding: 0 1.35rem;
     }
 
     /* ==========================================================================
-       ENCABEZADO LIMPIO CON LOGOTIPO PROTAGONISTA Y BOTÓN MENÚ AMPLIO
+       ENCABEZADO LIMPIO CON LOGOTIPO PROTAGONISTA Y BOTÓN MENÚ
        ========================================================================== */
     header.site-header {
       background: var(--surface);
@@ -104,22 +103,21 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 1rem;
-      padding: 0.75rem 0;
+      gap: 0.85rem;
+      padding: 0.7rem 0;
     }
     .brand-link {
       display: inline-flex;
       align-items: center;
-      gap: 0.9rem;
+      gap: 0.85rem;
       text-decoration: none;
       color: var(--navy);
-      padding: 0.25rem;
+      padding: 0.2rem;
       border-radius: 12px;
     }
-    /* Logotipo amplio y legible sin recortes */
     .brand-logo-box {
-      width: 68px;
-      height: 68px;
+      width: 64px;
+      height: 64px;
       padding: 6px;
       border-radius: 12px;
       background: var(--navy);
@@ -137,7 +135,7 @@
     }
     .brand-text strong {
       display: block;
-      font-size: 1.25rem;
+      font-size: 1.22rem;
       letter-spacing: 0.14em;
       font-weight: 800;
       line-height: 1.1;
@@ -145,17 +143,16 @@
     }
     .brand-text span {
       display: block;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       color: var(--ink-soft);
       font-weight: 600;
       margin-top: 2px;
     }
 
-    /* Acciones derechas del encabezado (Voz + Menú) */
     .header-actions {
       display: flex;
       align-items: center;
-      gap: 0.65rem;
+      gap: 0.6rem;
     }
     .audio-helper-btn {
       display: inline-flex;
@@ -165,7 +162,7 @@
       color: var(--navy);
       border: 1.5px solid var(--line);
       border-radius: 999px;
-      padding: 0.65rem 1rem;
+      padding: 0.6rem 0.95rem;
       min-height: 46px;
       font-size: 0.84rem;
       font-weight: 700;
@@ -179,11 +176,11 @@
       border-color: var(--navy);
     }
 
-    /* Navegación en Escritorio */
+    /* Navegación Escritorio */
     nav.desktop-nav ul {
       list-style: none;
       display: flex;
-      gap: 0.35rem 1.05rem;
+      gap: 0.35rem 1rem;
       margin: 0;
       padding: 0;
       align-items: center;
@@ -211,7 +208,6 @@
     }
     .nav-cta:hover { background: var(--brand-dark) !important; }
 
-    /* Botón Hamburguesa Amplio para Móvil / Tablet */
     .menu-toggle {
       display: none;
       align-items: center;
@@ -221,9 +217,9 @@
       color: #FFFFFF;
       border: 0;
       border-radius: 12px;
-      padding: 0.7rem 1.15rem;
+      padding: 0.7rem 1.1rem;
       min-height: 48px;
-      min-width: 104px;
+      min-width: 102px;
       font-weight: 800;
       font-size: 0.94rem;
       cursor: pointer;
@@ -232,21 +228,18 @@
     .menu-toggle:hover { background: var(--brand); }
 
     /* ==========================================================================
-       PANEL DE MENÚ DESPLEGABLE AMPLIO (INSPIRADO EN RUBÉN DUQUE + ACCESIBLE)
-       - Botones grandes de 54px de alto para evitar toques accidentales
-       - Separación generosa entre opciones
-       - Lectura limpia y ordenada para lectores de pantalla
+       MENÚ DESPLEGABLE EJECUTIVO (REDES ARRIBA + LOGO + TARJETAS CON "+")
        ========================================================================== */
     .mobile-drawer {
       position: fixed;
       inset: 0;
       z-index: 500;
-      background: var(--navy-deep);
+      background: linear-gradient(180deg, #070E20 0%, #0C1734 100%);
       color: #FFFFFF;
       display: none;
       flex-direction: column;
       overflow-y: auto;
-      padding: 1.25rem 1.5rem 2.5rem;
+      padding: 1rem 1.25rem 2.2rem;
       animation: drawerFade 0.22s ease-out;
     }
     .mobile-drawer.is-open { display: flex; }
@@ -254,96 +247,214 @@
       from { opacity: 0; transform: translateY(-8px); }
       to { opacity: 1; transform: translateY(0); }
     }
+
+    /* Franja superior de Redes Sociales dentro del Menú */
+    .drawer-social-strip {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.9rem;
+      padding-bottom: 0.95rem;
+      margin-bottom: 0.95rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .drawer-social-circle {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #FFFFFF;
+      display: grid;
+      place-items: center;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .drawer-social-circle:hover {
+      background: var(--gold);
+      color: #141118;
+      border-color: var(--gold);
+      transform: translateY(-2px);
+    }
+    .drawer-social-circle svg {
+      width: 17px;
+      height: 17px;
+      fill: currentColor;
+    }
+
+    /* Cabecera del menú con Logo nítido + Botón Cerrar circular */
     .drawer-top {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding-bottom: 1.1rem;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
-      margin-bottom: 1.25rem;
+      padding-bottom: 1rem;
+      margin-bottom: 0.85rem;
     }
     .drawer-brand {
       display: flex;
       align-items: center;
-      gap: 0.8rem;
+      gap: 0.85rem;
     }
-    .drawer-brand img {
-      width: 54px;
-      height: 54px;
-      object-fit: contain;
-      background: var(--navy);
+    .drawer-logo-wrap {
+      width: 56px;
+      height: 56px;
       padding: 5px;
-      border-radius: 10px;
-      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 12px;
+      background: var(--navy);
+      border: 1.5px solid rgba(255, 255, 255, 0.22);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .drawer-logo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
     }
     .drawer-brand strong {
       display: block;
-      font-size: 1.1rem;
+      font-size: 1.15rem;
       letter-spacing: 0.14em;
       color: #FFFFFF;
     }
     .drawer-brand span {
-      font-size: 0.75rem;
+      display: block;
+      font-size: 0.78rem;
       color: #FDE68A;
+      font-weight: 600;
     }
-    .drawer-close-btn {
-      background: rgba(255, 255, 255, 0.12);
+    .drawer-close-circle {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.08);
       color: #FFFFFF;
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      border-radius: 12px;
-      min-height: 48px;
-      padding: 0 1.1rem;
-      font-size: 0.95rem;
-      font-weight: 800;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      font-size: 1.15rem;
+      font-weight: 700;
       cursor: pointer;
-      font-family: var(--font-sans);
+      display: grid;
+      place-items: center;
+      transition: all 0.18s;
     }
-    .drawer-close-btn:hover {
+    .drawer-close-circle:hover {
       background: var(--gold);
       color: #141118;
     }
-    .drawer-nav-list {
+
+    .drawer-heading-group {
+      margin-bottom: 0.9rem;
+    }
+    .drawer-kicker {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #FDE68A;
+      margin-bottom: 0.2rem;
+    }
+    .drawer-subtitle {
+      margin: 0;
+      font-size: 0.88rem;
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    /* Tarjetas de navegación del menú (Ícono + Título + Subtítulo + "+") */
+    .drawer-cards-list {
       list-style: none;
       margin: 0;
       padding: 0;
       display: flex;
       flex-direction: column;
-      gap: 0.65rem; /* Espacio cómodo entre botones para no equivocarse al tocar */
+      gap: 0.65rem;
     }
-    .drawer-nav-list a {
+    .drawer-card-link {
       display: flex;
       align-items: center;
-      justify-content: center;
-      text-align: center;
-      min-height: 54px; /* Área táctil amplia */
-      padding: 0.85rem 1.25rem;
-      border-radius: 12px;
-      text-decoration: none;
-      font-size: 1.02rem;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: #FFFFFF;
+      justify-content: space-between;
+      gap: 0.9rem;
+      padding: 0.85rem 1.05rem;
+      border-radius: 16px;
       background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      transition: all 0.18s;
+      border: 1px solid rgba(255, 255, 255, 0.11);
+      text-decoration: none;
+      color: #FFFFFF;
+      transition: all 0.2s;
     }
-    .drawer-nav-list a:hover,
-    .drawer-nav-list a[aria-current="page"] {
-      background: var(--brand);
+    .drawer-card-link:hover,
+    .drawer-card-link[aria-current="page"] {
+      background: rgba(255, 255, 255, 0.12);
       border-color: var(--gold);
+    }
+    .drawer-card-link.is-cta-card {
+      background: linear-gradient(135deg, rgba(127, 29, 29, 0.55) 0%, rgba(15, 29, 63, 0.9) 100%);
+      border-color: rgba(253, 230, 138, 0.45);
+    }
+    .drawer-card-left {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      min-width: 0;
+    }
+    .drawer-icon-badge {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #FDE68A;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .drawer-card-link.is-cta-card .drawer-icon-badge {
+      background: var(--brand);
+      border-color: rgba(255, 255, 255, 0.28);
       color: #FFFFFF;
     }
-    .drawer-nav-list a.drawer-cta-highlight {
-      margin-top: 0.5rem;
-      background: var(--gold);
-      color: #141118;
-      border-color: var(--gold);
-      font-weight: 800;
+    .drawer-icon-badge svg {
+      width: 19px;
+      height: 19px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .drawer-card-text strong {
+      display: block;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      line-height: 1.25;
+    }
+    .drawer-card-text span {
+      display: block;
+      font-size: 0.78rem;
+      color: rgba(255, 255, 255, 0.68);
+      margin-top: 2px;
+    }
+    .drawer-plus {
+      font-size: 1.35rem;
+      font-weight: 400;
+      color: rgba(255, 255, 255, 0.65);
+      flex-shrink: 0;
+      line-height: 1;
+    }
+    .drawer-footer-note {
+      text-align: center;
+      margin-top: 1.35rem;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.45);
     }
 
     /* ==========================================================================
-       SISTEMA MULTI-PÁGINA (CADA APARTADO ES UNA PÁGINA PROPIA)
+       SISTEMA MULTI-PÁGINA
        ========================================================================== */
     .page-view {
       display: none;
@@ -375,32 +486,37 @@
     .breadcrumb-bar a:hover { text-decoration: underline; }
 
     /* ==========================================================================
-       SLIDER PRINCIPAL DE PORTADA CON FONDO DE CONFERENCIA (demian2.jpg)
+       HERO CON FONDO DE CONFERENCIA BIEN VISIBLE (Demian.jpeg) + RETRATO CIRCULAR
        ========================================================================== */
     .hero-stage {
       position: relative;
       background-color: var(--navy-deep);
       color: #FFFFFF;
       overflow: hidden;
-      padding: 3.5rem 0 4rem;
+      padding: 3.2rem 0 3.8rem;
     }
-    /* Fotografía de Demian dando conferencia como fondo atmosférico */
+    /* Fotografía de conferencia de fondo con visibilidad calibrada (46%) */
     .hero-bg-photo {
       position: absolute;
       inset: 0;
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: center 25%;
-      opacity: 0.22;
-      filter: grayscale(25%);
+      object-position: center 22%;
+      opacity: 0.46;
       pointer-events: none;
     }
+    /* Degradado calibrado para que se distinga la escena de conferencia y el texto siga ultra legible */
     .hero-stage::before {
       content: "";
       position: absolute;
       inset: 0;
-      background: linear-gradient(135deg, rgba(9, 17, 38, 0.94) 0%, rgba(15, 29, 63, 0.86) 55%, rgba(71, 17, 22, 0.9) 100%);
+      background: linear-gradient(
+        135deg,
+        rgba(9, 17, 38, 0.80) 0%,
+        rgba(15, 29, 63, 0.65) 52%,
+        rgba(88, 17, 17, 0.76) 100%
+      );
       pointer-events: none;
       z-index: 1;
     }
@@ -409,7 +525,7 @@
       z-index: 2;
       display: grid;
       grid-template-columns: 1.25fr 0.85fr;
-      gap: 2.5rem;
+      gap: 2.2rem;
       align-items: center;
     }
     .slide-item { display: none; }
@@ -425,45 +541,47 @@
       display: inline-flex;
       align-items: center;
       gap: 0.5rem;
-      background: rgba(255, 255, 255, 0.12);
-      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: rgba(9, 17, 38, 0.65);
+      border: 1px solid rgba(253, 230, 138, 0.4);
       padding: 0.4rem 0.95rem;
       border-radius: 999px;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 700;
       letter-spacing: 0.12em;
       text-transform: uppercase;
       color: #FDE68A;
-      margin-bottom: 1.1rem;
+      margin-bottom: 1rem;
     }
     .hero-title {
       font-family: var(--font-serif);
-      font-size: clamp(2.1rem, 4.6vw, 3.45rem);
+      font-size: clamp(2.05rem, 4.5vw, 3.35rem);
       line-height: 1.12;
-      margin: 0 0 1.1rem;
+      margin: 0 0 1rem;
       font-weight: 800;
+      text-shadow: 0 4px 18px rgba(0, 0, 0, 0.45);
     }
     .hero-desc {
-      font-size: 1.08rem;
-      color: rgba(255, 255, 255, 0.92);
+      font-size: 1.06rem;
+      color: #FFFFFF;
       max-width: 40rem;
-      margin: 0 0 1.8rem;
+      margin: 0 0 1.65rem;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
     }
     .btn-group {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.9rem;
+      gap: 0.85rem;
     }
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 0.5rem;
-      padding: 0.95rem 1.65rem;
+      padding: 0.92rem 1.6rem;
       min-height: 50px;
       border-radius: 999px;
       font-weight: 700;
-      font-size: 0.96rem;
+      font-size: 0.95rem;
       text-decoration: none;
       border: 2px solid transparent;
       cursor: pointer;
@@ -473,14 +591,14 @@
     .btn:hover { transform: translateY(-2px); }
     .btn-gold { background: var(--gold); color: #141118; }
     .btn-gold:hover { background: #D9AE34; box-shadow: 0 10px 25px rgba(197, 155, 39, 0.35); }
-    .btn-outline-light { border-color: rgba(255,255,255,0.65); color: #FFFFFF; background: rgba(255,255,255,0.08); }
-    .btn-outline-light:hover { background: rgba(255,255,255,0.18); }
+    .btn-outline-light { border-color: rgba(255,255,255,0.8); color: #FFFFFF; background: rgba(9, 17, 38, 0.45); }
+    .btn-outline-light:hover { background: rgba(255,255,255,0.2); }
     .btn-brand { background: var(--brand); color: #FFFFFF; }
     .btn-brand:hover { background: var(--brand-dark); }
     .btn-outline-dark { border-color: var(--ink); color: var(--ink); background: transparent; }
     .btn-outline-dark:hover { background: var(--ink); color: #FFFFFF; }
 
-    /* Marco circular del retrato de Demian */
+    /* Retrato circular principal */
     .hero-portrait-card {
       position: relative;
       display: flex;
@@ -488,12 +606,12 @@
       align-items: center;
     }
     .portrait-ring {
-      width: min(320px, 76vw);
+      width: min(315px, 75vw);
       aspect-ratio: 1 / 1;
       border-radius: 50%;
       padding: 8px;
-      background: linear-gradient(135deg, var(--gold), rgba(255,255,255,0.25), var(--brand));
-      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
+      background: linear-gradient(135deg, var(--gold), rgba(255,255,255,0.35), var(--brand));
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.55);
     }
     .portrait-ring img {
       width: 100%;
@@ -508,7 +626,7 @@
       margin-top: -1.4rem;
       background: var(--surface);
       color: var(--ink);
-      padding: 0.75rem 1.35rem;
+      padding: 0.72rem 1.35rem;
       border-radius: 999px;
       box-shadow: var(--shadow-lg);
       text-align: center;
@@ -517,13 +635,13 @@
     .portrait-badge strong { display: block; font-size: 0.95rem; color: var(--navy); }
     .portrait-badge span { display: block; font-size: 0.78rem; color: var(--brand); font-weight: 700; }
 
-    /* Controles del Slider Principal */
+    /* Controles del Slider */
     .slider-controls {
       position: relative;
       z-index: 2;
-      margin-top: 2.2rem;
-      padding-top: 1.2rem;
-      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      margin-top: 2rem;
+      padding-top: 1.15rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.22);
       display: flex;
       flex-wrap: wrap;
       align-items: center;
@@ -536,16 +654,16 @@
       width: 36px;
       border-radius: 999px;
       border: 0;
-      background: rgba(255, 255, 255, 0.28);
+      background: rgba(255, 255, 255, 0.35);
       cursor: pointer;
       transition: all 0.25s;
     }
     .slider-dot[aria-selected="true"] { width: 58px; background: var(--gold); }
     .slider-nav-btns { display: flex; gap: 0.6rem; align-items: center; }
     .slider-icon-btn {
-      background: rgba(255, 255, 255, 0.12);
+      background: rgba(9, 17, 38, 0.55);
       color: #FFFFFF;
-      border: 1px solid rgba(255, 255, 255, 0.25);
+      border: 1px solid rgba(255, 255, 255, 0.32);
       border-radius: 999px;
       padding: 0.55rem 1.05rem;
       min-height: 42px;
@@ -557,7 +675,7 @@
     .slider-icon-btn:hover { background: rgba(255, 255, 255, 0.24); }
 
     /* Secciones generales */
-    .section-pad { padding: 4rem 0; }
+    .section-pad { padding: 3.8rem 0; }
     .section-alt { background: var(--bg-alt); }
     .sec-title {
       font-family: var(--font-serif);
@@ -566,10 +684,10 @@
       margin: 0 0 0.65rem;
     }
     .sec-lead {
-      font-size: 1.08rem;
+      font-size: 1.06rem;
       color: var(--ink-soft);
       max-width: 44rem;
-      margin: 0 0 2.2rem;
+      margin: 0 0 2rem;
     }
 
     /* Métricas KPI */
@@ -577,6 +695,37 @@
     .kpi-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.45rem; box-shadow: var(--shadow-sm); }
     .kpi-card strong { display: block; font-family: var(--font-serif); font-size: 2.15rem; color: var(--brand); line-height: 1.1; margin-bottom: 0.35rem; }
     .kpi-card span { color: var(--ink-soft); font-size: 0.95rem; }
+
+    /* Bloque de autoridad y certificaciones en portada */
+    .authority-split {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 2.2rem;
+      align-items: center;
+    }
+    .cert-pills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.85rem;
+      margin-top: 1.35rem;
+    }
+    .cert-pill-box {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--navy);
+      border-radius: 10px;
+      padding: 0.85rem 1rem;
+    }
+    .cert-pill-box strong {
+      display: block;
+      font-size: 0.88rem;
+      color: var(--navy);
+    }
+    .cert-pill-box span {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--ink-soft);
+    }
 
     /* Tarjetas */
     .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 1.35rem; }
@@ -655,7 +804,6 @@
       flex-direction: column;
       justify-content: center;
     }
-    /* Cita corregida: un solo símbolo tipográfico limpio y sin comillas duplicadas */
     .collab-quote-badge {
       display: inline-block;
       font-size: 0.76rem;
@@ -732,26 +880,27 @@
     @media (max-width: 960px) {
       nav.desktop-nav { display: none; }
       .menu-toggle { display: inline-flex; }
-      .slider-grid, .audio-box, .contact-layout { grid-template-columns: 1fr; }
+      .slider-grid, .audio-box, .contact-layout, .authority-split { grid-template-columns: 1fr; }
+      .cert-pills-grid { grid-template-columns: 1fr; }
       .collab-split-grid { grid-template-columns: 1fr; }
       .collab-quote-col { padding: 2.2rem 0; border-right: 0; border-bottom: 1px solid rgba(255, 255, 255, 0.14); }
       .collab-slider-col { padding: 2.2rem 0; }
       .collab-bottom-grid { grid-template-columns: 1fr; text-align: center; }
       .collab-privacy-box { border-left: 0; border-right: 0; border-top: 1px solid rgba(255, 255, 255, 0.14); border-bottom: 1px solid rgba(255, 255, 255, 0.14); padding: 0.95rem 0; }
       .collab-social-align { justify-content: center; }
-      .brand-logo-box { width: 58px; height: 58px; }
-      .audio-label-text { display: none; } /* En móvil deja el botón compacto y claro */
+      .brand-logo-box { width: 56px; height: 56px; }
+      .audio-label-text { display: none; }
     }
   </style>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Saltar directamente al contenido principal</a>
 
-  <!-- Región de anuncios en vivo para lectores de pantalla (NVDA / JAWS / VoiceOver) -->
+  <!-- Región de anuncios en vivo para lectores de pantalla -->
   <div id="sr-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
 
   <!-- =========================================================================
-       ENCABEZADO LIMPIO CON LOGOTIPO PROTAGONISTA Y BOTÓN DE MENÚ AMPLIO
+       ENCABEZADO LIMPIO CON LOGOTIPO PROTAGONISTA Y BOTÓN DE MENÚ
        ========================================================================= -->
   <header class="site-header">
     <div class="wrap header-inner">
@@ -765,7 +914,6 @@
         </div>
       </a>
 
-      <!-- Navegación en pantallas grandes -->
       <nav class="desktop-nav" aria-label="Navegación principal del sitio">
         <ul>
           <li><a href="#inicio" data-route="inicio" aria-current="page">Inicio</a></li>
@@ -779,7 +927,6 @@
         </ul>
       </nav>
 
-      <!-- Controles de Voz y Menú Amplio -->
       <div class="header-actions">
         <button type="button" class="audio-helper-btn" id="btn-narrator" onclick="togglePageNarrator()" aria-label="Escuchar resumen de esta página">
           <span aria-hidden="true">🔊</span>
@@ -794,45 +941,184 @@
   </header>
 
   <!-- =========================================================================
-       PANEL DE MENÚ MÓVIL AMPLIO Y ESPACIADO (ESTILO RUBÉN DUQUE + ACCESIBLE)
+       MENÚ DESPLEGABLE EJECUTIVO (REDES ARRIBA + LOGO + TARJETAS CON "+")
        ========================================================================= -->
   <div id="mobile-drawer" class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Menú principal de Grupo Diomara">
+
+    <!-- Fila superior de redes sociales -->
+    <div class="drawer-social-strip" aria-label="Redes sociales oficiales de Demian Fernández">
+      <a class="drawer-social-circle" href="https://www.tiktok.com/@demian.fernandez14" target="_blank" rel="noopener" aria-label="TikTok oficial">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+      </a>
+      <a class="drawer-social-circle" href="https://www.instagram.com/demian.fernandez.108/" target="_blank" rel="noopener" aria-label="Instagram oficial">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85 0 3.2-.01 3.58-.07 4.85-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07-3.2 0-3.58-.01-4.85-.07-3.26-.15-4.77-1.7-4.92-4.92-.06-1.27-.07-1.64-.07-4.85 0-3.2.01-3.58.07-4.85C2.38 3.92 3.9 2.38 7.15 2.23 8.42 2.17 8.8 2.16 12 2.16zm0-2.16C8.74 0 8.33.01 7.05.07 2.7.27.27 2.7.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.2 4.36 2.62 6.78 6.98 6.98 1.28.06 1.69.07 4.95.07s3.67-.01 4.95-.07c4.35-.2 6.78-2.62 6.98-6.98.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.2-4.35-2.62-6.78-6.98-6.98C15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg>
+      </a>
+      <a class="drawer-social-circle" href="https://www.facebook.com/demian.fernandez.108" target="_blank" rel="noopener" aria-label="Facebook oficial">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.675 0H1.325C.593 0 0 .593 0 1.325v21.351C0 23.407.593 24 1.325 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116c.73 0 1.323-.593 1.323-1.325V1.325C24 .593 23.407 0 22.675 0z"/></svg>
+      </a>
+      <a class="drawer-social-circle" href="https://www.linkedin.com/in/demianfernandezgarcia/" target="_blank" rel="noopener" aria-label="LinkedIn oficial">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+      </a>
+    </div>
+
+    <!-- Logo nítido de Grupo Diomara + Botón Cerrar -->
     <div class="drawer-top">
       <div class="drawer-brand">
-        <img src="logo.png" alt="Logo Grupo Diomara">
+        <div class="drawer-logo-wrap">
+          <img src="logo.png" alt="Logo oficial Grupo Diomara" onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=&quot;color:#FDE68A;font-weight:800;font-size:1.4rem;&quot;>D</span>';">
+        </div>
         <div>
           <strong>DIOMARA</strong>
-          <span>Coach Demian Fernández</span>
+          <span>Explora nuestro universo</span>
         </div>
       </div>
-      <button type="button" class="drawer-close-btn" id="btn-close-menu" onclick="closeMobileMenu()" aria-label="Cerrar menú">
-        Cerrar ✕
+      <button type="button" class="drawer-close-circle" id="btn-close-menu" onclick="closeMobileMenu()" aria-label="Cerrar menú">
+        ✕
       </button>
     </div>
 
+    <div class="drawer-heading-group">
+      <span class="drawer-kicker">Menú Principal</span>
+      <p class="drawer-subtitle">Elige un área y descubre qué encontrarás dentro.</p>
+    </div>
+
+    <!-- Lista de tarjetas con ícono, subtítulo y "+" -->
     <nav aria-label="Secciones del sitio">
-      <ul class="drawer-nav-list">
-        <li><a href="#inicio" data-route="inicio" aria-current="page">Inicio</a></li>
-        <li><a href="#sobre" data-route="sobre">Sobre Demian</a></li>
-        <li><a href="#conferencias" data-route="conferencias">Conferencias y Talleres</a></li>
-        <li><a href="#metamorfosis" data-route="metamorfosis">Diplomado Metamorfosis</a></li>
-        <li><a href="#libros" data-route="libros">Libros</a></li>
-        <li><a href="#muestra" data-route="muestra">Pruébalo Gratis</a></li>
-        <li><a href="#clientes" data-route="clientes">Empresas y Clientes</a></li>
-        <li><a href="#contacto" data-route="contacto" class="drawer-cta-highlight">Contratar Conferencia</a></li>
+      <ul class="drawer-cards-list">
+        <li>
+          <a href="#inicio" data-route="inicio" class="drawer-card-link" aria-current="page">
+            <div class="drawer-card-left">
+              <span class="drawer-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
+              </span>
+              <div class="drawer-card-text">
+                <strong>Inicio</strong>
+                <span>Conoce Grupo Diomara</span>
+              </div>
+            </div>
+            <span class="drawer-plus" aria-hidden="true">+</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="#sobre" data-route="sobre" class="drawer-card-link">
+            <div class="drawer-card-left">
+              <span class="drawer-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.8-4 14.2-4 16 0"/></svg>
+              </span>
+              <div class="drawer-card-text">
+                <strong>Sobre Demian</strong>
+                <span>Historia y trayectoria</span>
+              </div>
+            </div>
+            <span class="drawer-plus" aria-hidden="true">+</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="#conferencias" data-route="conferencias" class="drawer-card-link">
+            <div class="drawer-card-left">
+              <span class="drawer-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15 9 22 12 15 15 12 22 9 15 2 12 9 9 12 2"/></svg>
+              </span>
+              <div class="drawer-card-text">
+                <strong>Conferencias</strong>
+                <span>Charlas, talleres y eventos</span>
+              </div>
+            </div>
+            <span class="drawer-plus" aria-hidden="true">+</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="#metamorfosis" data-route="metamorfosis" class="drawer-card-link">
+            <div class="drawer-card-left">
+              <span class="drawer-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M6.3 6.3l11.4 11.4M17.7 6.3L6.3 17.7"/></svg>
+              </span>
+              <div class="drawer-card-text">
+                <strong>Metamorfosis</strong>
+                <span>Diplomado de transformación</span>
+              </div>
+            </div>
+            <span class="drawer-plus" aria-hidden="true">+</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="#libros" data-route="libros" class="drawer-card-link">
+            <div class="drawer-card-left">
+              <span class="drawer-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </span>
+              <div class="drawer-card-text">
+                <strong>Libros</strong>
+                <span>Publicaciones y lecturas</span>
+              </div>
+            </div>
+            <span class="drawer-plus" aria-hidden="true">+</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="#muestra" data-route="muestra" class="drawer-card-link">
+            <div class="drawer-card-left">
+              <span class="drawer-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+              </span>
+              <div class="drawer-card-text">
+                <strong>Pruébalo gratis</strong>
+                <span>Escucha una muestra</span>
+              </div>
+            </div>
+            <span class="drawer-plus" aria-hidden="true">+</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="#clientes" data-route="clientes" class="drawer-card-link">
+            <div class="drawer-card-left">
+              <span class="drawer-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/></svg>
+              </span>
+              <div class="drawer-card-text">
+                <strong>Empresas y clientes</strong>
+                <span>Experiencia y confianza</span>
+              </div>
+            </div>
+            <span class="drawer-plus" aria-hidden="true">+</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="#contacto" data-route="contacto" class="drawer-card-link is-cta-card">
+            <div class="drawer-card-left">
+              <span class="drawer-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </span>
+              <div class="drawer-card-text">
+                <strong>Contacto y contratación</strong>
+                <span>Hablemos de tu proyecto</span>
+              </div>
+            </div>
+            <span class="drawer-plus" aria-hidden="true">+</span>
+          </a>
+        </li>
       </ul>
     </nav>
+
+    <div class="drawer-footer-note">GRUPO DIOMARA · TRANSFORMACIÓN QUE TRASCIENDE</div>
   </div>
 
   <main id="main-content">
 
     <!-- =======================================================================
-         PÁGINA 1: INICIO (CON FONDO DE CONFERENCIA + RETRATO DE DEMIAN)
+         PÁGINA 1: INICIO DE ALTO IMPACTO (CON TODO LO ESENCIAL VISIBLE DESDE EL PRIMER VISTAZO)
          ======================================================================= -->
     <div id="view-inicio" class="page-view is-active" role="region" aria-label="Página de Inicio">
       <section class="hero-stage" aria-roledescription="carrusel" aria-label="Destacados de Grupo Diomara">
-        <!-- Fotografía de conferencia en segundo plano -->
-        <img class="hero-bg-photo" src="Demian2.jpeg" alt="" aria-hidden="true">
+        <!-- Fotografía de Demian dando conferencia con visibilidad calibrada -->
+        <img class="hero-bg-photo" src="Demian.jpeg" alt="" aria-hidden="true">
 
         <div class="wrap">
           <div class="slider-grid">
@@ -879,7 +1165,7 @@
 
             <div class="hero-portrait-card">
               <div class="portrait-ring">
-                <img src="Demian.jpeg" alt="Coach Demian Fernández García hablando con micrófono de diadema durante una conferencia magistral">
+                <img src="demian.jpg" alt="Coach Demian Fernández García hablando con micrófono de diadema durante una conferencia magistral" onerror="this.style.opacity='0'">
               </div>
               <div class="portrait-badge">
                 <strong>Coach Demian Fernández</strong>
@@ -903,7 +1189,7 @@
         </div>
       </section>
 
-      <!-- Métricas de confianza -->
+      <!-- 1. MÉTRICAS DE IMPACTO COMPROBADO -->
       <section class="section-pad" aria-labelledby="h-cifras">
         <div class="wrap">
           <h2 id="h-cifras" class="sec-title">Resultados comprobados en organizaciones líderes</h2>
@@ -917,44 +1203,116 @@
         </div>
       </section>
 
-      <!-- Accesos a apartados independientes -->
-      <section class="section-pad section-alt" aria-labelledby="h-explora">
+      <!-- 2. AUTORIDAD E HISTORIA DE DEMIAN DIRECTA EN INICIO -->
+      <section class="section-pad section-alt" aria-labelledby="h-autoridad">
+        <div class="wrap authority-split">
+          <div>
+            <span class="card-tag">Speaker Internacional · Autor Bestseller</span>
+            <h2 id="h-autoridad" class="sec-title">¿Por qué las empresas eligen al Coach Demian Fernández?</h2>
+            <p style="font-size:1.03rem;color:var(--ink);">
+              Tras perder la vista hace varios años, Demian inició el camino del descubrimiento y dominio del <strong>“Poder interior”</strong>. Hoy transmite no solo teoría, sino una experiencia vivencial que transforma la actitud de equipos directivos, comerciales y operativos.
+            </p>
+            <div class="cert-pills-grid">
+              <div class="cert-pill-box">
+                <strong>ICF &amp; ICC Londres</strong>
+                <span>Coaching Multidimensional Internacional</span>
+              </div>
+              <div class="cert-pill-box">
+                <strong>Certificación CONOCER</strong>
+                <span>Instructor certificado (Folio B20912)</span>
+              </div>
+              <div class="cert-pill-box">
+                <strong>Ponente Magistral Global</strong>
+                <span>Congreso Internacional AMIBIO · Colombia</span>
+              </div>
+              <div class="cert-pill-box">
+                <strong>Unión Europea &amp; ONCE</strong>
+                <span>Diplomado en Tecnologías y Liderazgo</span>
+              </div>
+            </div>
+            <div class="btn-group" style="margin-top:1.5rem;">
+              <a href="#sobre" data-route="sobre" class="btn btn-brand">Leer biografía completa →</a>
+              <a href="#contacto" data-route="contacto" class="btn btn-outline-dark">Consultar fechas disponibles</a>
+            </div>
+          </div>
+          <div>
+            <img src="Demian.jpeg" alt="Coach Demian Fernández impartiendo una conferencia magistral ante directivos" style="width:100%;border-radius:14px;border:1px solid var(--line);box-shadow:var(--shadow-lg);">
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. CONFERENCIAS Y PROGRAMAS ESTRELLA DIRECTOS PARA COTIZAR -->
+      <section class="section-pad" aria-labelledby="h-temas-inicio">
         <div class="wrap">
-          <h2 id="h-explora" class="sec-title">Explora cada área de Grupo Diomara</h2>
-          <p class="sec-lead">Selecciona un apartado para abrir su página completa con todos los detalles, temarios y opciones de contratación.</p>
+          <h2 id="h-temas-inicio" class="sec-title">Conferencias y programas más solicitados</h2>
+          <p class="sec-lead">Eventos diseñados a la medida en modalidad presencial o en línea, formato TED o taller vivencial.</p>
           <div class="cards-grid">
             <article class="card">
               <div>
-                <span class="card-tag">Empresas y Congresos</span>
-                <h3>Conferencias y Talleres</h3>
-                <p>Modalidad TED o extendida, presencial y en línea: Liderazgo emocional, Inteligencia emocional, Negociación, Ventas y Team Building.</p>
+                <span class="card-tag">Conferencia Magistral</span>
+                <h3>El poder de crecer sin límites</h3>
+                <p>Rompe barreras mentales, despierta la resiliencia y desbloquea el potencial individual y colectivo de toda tu organización.</p>
               </div>
-              <a href="#conferencias" data-route="conferencias" class="card-link">Abrir página de conferencias →</a>
+              <a href="#contacto" onclick="selectTopicAndGo('Conferencia: El poder de crecer sin límites')" class="card-link">Cotizar esta conferencia →</a>
             </article>
+
             <article class="card">
               <div>
-                <span class="card-tag">Programa Estrella</span>
+                <span class="card-tag">Liderazgo y Emociones</span>
+                <h3>Liderazgo e Inteligencia Emocional</h3>
+                <p>Entrenamiento práctico en nutrición emocional para dirigir equipos con claridad, influencia positiva y alto compromiso bajo presión.</p>
+              </div>
+              <a href="#contacto" onclick="selectTopicAndGo('Taller: Liderazgo e Inteligencia Emocional')" class="card-link">Cotizar este taller →</a>
+            </article>
+
+            <article class="card">
+              <div>
+                <span class="card-tag">Programa Ejecutivo · 6 Módulos</span>
                 <h3>Diplomado Metamorfosis</h3>
-                <p>Entrenamiento intensivo en 6 módulos para desarrollar multihabilidades en mandos medios, gerentes y directivos.</p>
+                <p>Formación integral en multihabilidades para mandos medios y directivos: negociación, toma de decisiones y productividad.</p>
               </div>
-              <a href="#metamorfosis" data-route="metamorfosis" class="card-link">Leer programa completo →</a>
+              <a href="#metamorfosis" data-route="metamorfosis" class="card-link">Ver los 6 módulos →</a>
             </article>
+
             <article class="card">
               <div>
-                <span class="card-tag">Editorial y Crecimiento Personal</span>
-                <h3>Libros de Demian Fernández</h3>
-                <p>Conoce sus obras sobre crecimiento sin límites y poder interior, con capítulos de muestra y compra directa.</p>
+                <span class="card-tag">Comercial y Servicio</span>
+                <h3>Ventas Persuasivas y Atención al Cliente</h3>
+                <p>Multiplica los resultados de tus ejecutivos comerciales y eleva los estándares de servicio con inteligencia de género.</p>
               </div>
-              <a href="#libros" data-route="libros" class="card-link">Ir a la librería →</a>
+              <a href="#contacto" onclick="selectTopicAndGo('Curso: Ventas y atención al cliente')" class="card-link">Cotizar este curso →</a>
             </article>
-            <article class="card">
-              <div>
-                <span class="card-tag">Experiencia Auditiva</span>
-                <h3>Pruébalo Gratis</h3>
-                <p>Escucha un fragmento de conferencia con transcripción completa accesible antes de tomar tu decisión.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. CÁPSULA AUDITIVA DE MUESTRA DIRECTA EN PORTADA -->
+      <section class="section-pad section-alt" aria-labelledby="h-muestra-inicio">
+        <div class="wrap">
+          <div class="audio-box">
+            <div>
+              <span class="eyebrow">Escucha antes de contratar · 2 min</span>
+              <h2 id="h-muestra-inicio" style="font-family:var(--font-serif);margin:0 0 0.5rem;">“No se trata de lo que ves, sino de hacia dónde miras”</h2>
+              <p style="opacity:0.9;">Escucha una cápsula de demostración de la conferencia <em>El poder de crecer sin límites</em> o explora sus libros.</p>
+
+              <div class="audio-controls">
+                <button type="button" class="play-circle" id="btn-home-play" onclick="toggleHomeSampleSpeech()" aria-label="Reproducir o pausar muestra de conferencia">▶</button>
+                <div style="flex:1;">
+                  <div style="font-size:0.86rem;font-weight:700;margin-bottom:0.35rem;" id="home-sample-status">Toca ▶ para escuchar el mensaje de Demian</div>
+                  <div class="wave-bar" aria-hidden="true"><div class="wave-fill" id="home-sample-bar"></div></div>
+                </div>
               </div>
-              <a href="#muestra" data-route="muestra" class="card-link">Ir a muestra gratuita →</a>
-            </article>
+            </div>
+
+            <div class="card" style="color:var(--ink);">
+              <span class="card-tag">Publicaciones y Llamada Diagnóstico</span>
+              <h3>Conoce sus libros o agenda una sesión</h3>
+              <p>Adquiere ejemplares para tu equipo o agenda una llamada de 15 minutos sin costo con Grupo Diomara.</p>
+              <div class="btn-group">
+                <a href="#libros" data-route="libros" class="btn btn-brand">Ver libros</a>
+                <a href="#contacto" data-route="contacto" class="btn btn-outline-dark">Agendar llamada</a>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -989,7 +1347,7 @@
               </div>
             </div>
             <div>
-              <img src="demian2.jpg" alt="Coach Demian Fernández exponiendo en conferencia empresarial" style="width:100%;border-radius:14px;border:1px solid var(--line);box-shadow:var(--shadow-lg);background:var(--bg-alt);">
+              <img src="Demian.jpeg" alt="Coach Demian Fernández exponiendo en conferencia empresarial" style="width:100%;border-radius:14px;border:1px solid var(--line);box-shadow:var(--shadow-lg);background:var(--bg-alt);">
             </div>
           </div>
 
@@ -1038,7 +1396,7 @@
               <div>
                 <span class="card-tag">Conferencia Magistral</span>
                 <h3>El poder de crecer sin límites</h3>
-                <p>Cómo romper barreras mentales, despertar la resiliencia y desbloquear el máximo potencial individual y colectivo.</p>
+                <p>Cómo romper barreras mentales, despertar la resiliencia y desbloquea el máximo potencial individual y colectivo.</p>
               </div>
               <a href="#contacto" onclick="selectTopicAndGo('Conferencia: El poder de crecer sin límites')" class="card-link">Cotizar esta conferencia →</a>
             </article>
@@ -1278,7 +1636,7 @@
     </div>
 
     <!-- =======================================================================
-         PÁGINA 7: CLIENTES Y EMPRESAS (LAS 22 EMPRESAS REALES)
+         PÁGINA 7: CLIENTES Y EMPRESAS
          ======================================================================= -->
     <div id="view-clientes" class="page-view" role="region" aria-label="Página de Clientes y Empresas">
       <div class="breadcrumb-bar">
@@ -1487,8 +1845,6 @@
        MÓDULO DE CIERRE EJECUTIVO CON SLIDER 2x2 DE EMPRESAS COLABORADORAS
        ========================================================================= -->
   <footer class="collab-showcase">
-
-    <!-- 1. BANDA SUPERIOR DE LLAMADO A LA ACCIÓN -->
     <div class="collab-cta-bar">
       <div class="wrap collab-cta-inner">
         <h2>¿LISTO PARA TRANSFORMAR A TU EQUIPO?</h2>
@@ -1496,11 +1852,8 @@
       </div>
     </div>
 
-    <!-- 2. BANDA CENTRAL DIVIDIDA: FILOSOFÍA (IZQ) + SLIDER EMPRESAS 2x2 (DER) -->
     <div class="collab-split-band">
       <div class="wrap collab-split-grid">
-
-        <!-- Columna Izquierda (Comillas corregidas: sin doble comilla flotante) -->
         <div class="collab-quote-col">
           <span class="collab-quote-badge">Filosofía Grupo Diomara</span>
           <blockquote class="collab-quote-text">
@@ -1512,7 +1865,6 @@
           <span class="collab-quote-pill">Más de 100,000 personas formadas · Garantía de Resultados</span>
         </div>
 
-        <!-- Columna Derecha: SLIDER DE COLABORADORES (4 LOGOS POR DIAPOSITIVA EN 2x2) -->
         <div class="collab-slider-col" aria-roledescription="carrusel" aria-label="Empresas y colaboradores que han trabajado con Grupo Diomara">
           <div class="collab-slider-header">
             <h3 class="collab-slider-title">
@@ -1525,7 +1877,6 @@
             </div>
           </div>
 
-          <!-- SLIDE EMPRESAS 1 DE 6 -->
           <div class="logo-slide-page is-active" data-collab-page="0">
             <div class="logo-slot-card"><img src="amis.png" alt="AMIS · Asociación Mexicana de Instituciones de Seguros" onerror="this.outerHTML='<span class=&quot;logo-fallback-label&quot;>AMIS<small>Instituciones de Seguros</small></span>'"></div>
             <div class="logo-slot-card"><img src="uquifa.png" alt="Uquifa" onerror="this.outerHTML='<span class=&quot;logo-fallback-label&quot;>UQUIFA<small>Farmoquímica</small></span>'"></div>
@@ -1533,7 +1884,6 @@
             <div class="logo-slot-card"><img src="montepiedad.png" alt="Nacional Monte de Piedad" onerror="this.outerHTML='<span class=&quot;logo-fallback-label&quot;>MONTE DE PIEDAD<small>Institución</small></span>'"></div>
           </div>
 
-          <!-- SLIDE EMPRESAS 2 DE 6 -->
           <div class="logo-slide-page" data-collab-page="1">
             <div class="logo-slot-card"><img src="metlife.png" alt="MetLife" onerror="this.outerHTML='<span class=&quot;logo-fallback-label&quot;>MetLife<small>Aseguradora</small></span>'"></div>
             <div class="logo-slot-card"><img src="unilever.png" alt="Unilever" onerror="this.outerHTML='<span class=&quot;logo-fallback-label&quot;>Unilever<small>Consumo Global</small></span>'"></div>
@@ -1541,7 +1891,6 @@
             <div class="logo-slot-card"><img src="cfe.png" alt="CFE · Comisión Federal de Electricidad" onerror="this.outerHTML='<span class=&quot;logo-fallback-label&quot;>CFE<small>Comisión Federal de Electricidad</small></span>'"></div>
           </div>
 
-          <!-- SLIDE EMPRESAS 3 DE 6 -->
           <div class="logo-slide-page" data-collab-page="2">
             <div class="logo-slot-card"><img src="inbursa.png" alt="Inbursa Grupo Financiero" onerror="this.outerHTML='<span class=&quot;logo-fallback-label&quot;>INBURSA<small>Grupo Financiero</small></span>'"></div>
             <div class="logo-slot-card"><img src="nasoft.png" alt="Nasoft" onerror="this.outerHTML='<span class=&quot;logo-fallback-label&quot;>NASOFT<small>Tecnología</small></span>'"></div>
@@ -1549,7 +1898,6 @@
             <div class="logo-slot-card"><img src="keken.png" alt="Kekén" onerror="this.outerHTML='<span class=&quot;logo-fallback-label&quot;>Kekén<small>Agroindustria</small></span>'"></div>
           </div>
 
-          <!-- SLIDE EMPRESAS 4 DE 6 -->
           <div class="logo-slide-page" data-collab-page="3">
             <div class="logo-slot-card"><img src="telcel.png" alt="Telcel" onerror="this.outerHTML='<span class=&quot;logo-fallback-label&quot;>telcel<small>Telecomunicaciones</small></span>'"></div>
             <div class="logo-slot-card"><img src="amasfac.png" alt="AMASFAC Asesores" onerror="this.outerHTML='<span class=&quot;logo-fallback-label&quot;>AMASFAC<small>Asesores</small></span>'"></div>
@@ -1557,7 +1905,6 @@
             <div class="logo-slot-card"><img src="dalinde.png" alt="Dalinde Centro Médico" onerror="this.outerHTML='<span class=&quot;logo-fallback-label&quot;>Dalinde<small>Centro Médico</small></span>'"></div>
           </div>
 
-          <!-- SLIDE EMPRESAS 5 DE 6 -->
           <div class="logo-slide-page" data-collab-page="4">
             <div class="logo-slot-card"><img src="qualitas.png" alt="Quálitas" onerror="this.outerHTML='<span class=&quot;logo-fallback-label&quot;>Quálitas<small>Compañía de Seguros</small></span>'"></div>
             <div class="logo-slot-card"><img src="pioneer.png" alt="Pioneer" onerror="this.outerHTML='<span class=&quot;logo-fallback-label&quot;>Pioneer<small>Tecnología</small></span>'"></div>
@@ -1565,7 +1912,6 @@
             <div class="logo-slot-card"><img src="aspa.png" alt="ASPA" onerror="this.outerHTML='<span class=&quot;logo-fallback-label&quot;>ASPA<small>Aviación</small></span>'"></div>
           </div>
 
-          <!-- SLIDE EMPRESAS 6 DE 6 -->
           <div class="logo-slide-page" data-collab-page="5">
             <div class="logo-slot-card"><img src="aspro.png" alt="ASPRO" onerror="this.outerHTML='<span class=&quot;logo-fallback-label&quot;>ASPRO<small>Organización</small></span>'"></div>
             <div class="logo-slot-card"><img src="sky.png" alt="Sky" onerror="this.outerHTML='<span class=&quot;logo-fallback-label&quot;>SKY<small>Telecomunicaciones</small></span>'"></div>
@@ -1583,11 +1929,9 @@
             <a href="#clientes" data-route="clientes" class="collab-all-link">Ver todas las empresas →</a>
           </div>
         </div>
-
       </div>
     </div>
 
-    <!-- 3. BANDA INFERIOR: © 2026 | AVISO DE PRIVACIDAD | REDES SOCIALES -->
     <div class="collab-bottom-bar">
       <div class="wrap collab-bottom-grid">
         <div class="collab-copy">
@@ -1659,7 +2003,7 @@
       mobileDrawer.classList.add('is-open');
       btnOpenMenu.setAttribute('aria-expanded', 'true');
       document.body.style.overflow = 'hidden';
-      announceSR('Menú principal abierto. Usa flechas o tabulador para elegir una sección.');
+      announceSR('Menú principal abierto. Usa flechas o tabulador para elegir un área.');
       setTimeout(() => btnCloseMenu.focus(), 50);
     }
 
@@ -1686,7 +2030,6 @@
       const targetView = document.getElementById('view-' + route);
       if (targetView) targetView.classList.add('is-active');
 
-      // Actualizar estado activo tanto en escritorio como en el menú móvil
       document.querySelectorAll('a[data-route]').forEach(link => {
         if (link.getAttribute('data-route') === route) {
           link.setAttribute('aria-current', 'page');
@@ -1757,7 +2100,7 @@
     }
 
     /* ==========================================================================
-       3. SLIDER 2x2 DE EMPRESAS COLABORADORAS (22 EMPRESAS REALES)
+       3. SLIDER 2x2 DE EMPRESAS COLABORADORAS
        ========================================================================== */
     let currentCollabPage = 0;
     const collabPages = document.querySelectorAll('.logo-slide-page');
@@ -1790,7 +2133,7 @@
     }
 
     /* ==========================================================================
-       4. ASISTENTE DE VOZ INTEGRADO PARA LECTORES DE PANTALLA Y VISITANTES
+       4. ASISTENTE DE VOZ Y MUESTRA AUDITIVA
        ========================================================================== */
     function announceSR(msg) {
       const el = document.getElementById('sr-announcer');
@@ -1819,6 +2162,35 @@
       };
       if (label) label.textContent = 'Detener lectura';
       window.speechSynthesis.speak(utterance);
+    }
+
+    function toggleHomeSampleSpeech() {
+      if (!('speechSynthesis' in window)) return;
+      const btn = document.getElementById('btn-home-play');
+      const status = document.getElementById('home-sample-status');
+      const bar = document.getElementById('home-sample-bar');
+
+      if (window.speechSynthesis.speaking) {
+        window.speechSynthesis.cancel();
+        btn.textContent = '▶';
+        status.textContent = 'Muestra pausada';
+        bar.style.width = '35%';
+        return;
+      }
+
+      const text = document.getElementById('sample-transcript-text').textContent;
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = 'es-MX';
+      utter.rate = 0.98;
+      btn.textContent = '⏸';
+      status.textContent = 'Reproduciendo muestra auditiva...';
+      bar.style.width = '85%';
+      utter.onend = () => {
+        btn.textContent = '▶';
+        status.textContent = 'Muestra finalizada';
+        bar.style.width = '100%';
+      };
+      window.speechSynthesis.speak(utter);
     }
 
     function toggleSampleSpeech() {
